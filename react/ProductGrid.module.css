@@ -46,8 +46,8 @@
   border: red 1px solid;
   align-content: center;
   align-items: center;
-  gap: 10px;
-  padding: 12px 16px 14px;
+  gap: 5px;
+  padding: 6px 10px 6px;
 }
 .panel_content {
   display: flex;
@@ -66,7 +66,7 @@
 }
 .productName {
   font-family: 'Playfair Display', serif;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   color: #000;  
   text-align: center;
