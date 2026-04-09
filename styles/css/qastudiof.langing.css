@@ -1,0 +1,8 @@
+/* ── CSS Variables ──────────────────────────────────────── */
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: var(--font-body, sans-serif);
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --transition-base: 0.25s ease;
+}

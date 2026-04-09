@@ -1,18 +1,46 @@
 {
   "store.home": {
     "blocks": [
-      "list-context.image-list#demo",
-      /* You can make references to blocks defined in other files.
-       * For example, `flex-layout.row#deals` is defined in the `deals.json` file. */
-      "flex-layout.row#deals",
-      "__fold__",
-      "rich-text#shelf-title",
-      "flex-layout.row#shelf",
-      "info-card#home",
-      "rich-text#question",
-      "rich-text#link",
-      "newsletter"
+      "hero-slider#landing",
+      "product-grid#landing",
+      "moments#landing",
+      "session-photos#landing"
+      // ,
+      // "list-context.image-list#demo",
+      // /* You can make references to blocks defined in other files.
+      //  * For example, `flex-layout.row#deals` is defined in the `deals.json` file. */
+      // "flex-layout.row#deals",
+      // "__fold__",
+      // "rich-text#shelf-title",
+      // "flex-layout.row#shelf",
+      // "info-card#home",
+      // "rich-text#question",
+      // "rich-text#link",
+      // "newsletter"
     ]
+  },
+
+  "hero-slider#landing": {
+    "props": {
+      "autoPlay": true,
+      "autoPlayInterval": 5000,
+      "slides": [
+        {
+          "image": "https://qastudiof.vtexassets.com/assets/vtex.file-manager-graphql/images/dc343ea5-e09f-4e48-9fed-b93b3ae5cdfa___20fe5827f41ded3faf525f7ed3344541.jpg",
+          "mobileImage": "https://qastudiof.vtexassets.com/assets/vtex.file-manager-graphql/images/0547e1f0-ce2d-4779-8ce3-db3908aa4f85___e3089b6d0a01ff68147f69e6be640f3b.png",
+          "title": "BOOTS",
+          "buttonText": "View boots",
+          "buttonUrl": "/boots"
+        },
+        {
+          "image": "https://qastudiof.vtexassets.com/assets/vtex.file-manager-graphql/images/06d9fdf9-a8e6-48ab-b2de-afa27b90eb85___92883cc48f353fa0852744866b4d35af.png",
+          "mobileImage": "https://qastudiof.vtexassets.com/assets/vtex.file-manager-graphql/images/7947e320-2786-498b-af5b-601148303c2f___533c5849c8ebae8db1e69ab05c201b5c.png",
+          "title": "JEANS",
+          "buttonText": "View jeans",
+          "buttonUrl": "/jeans"
+        }
+      ]
+    }
   },
 
   "list-context.image-list#demo": {
@@ -32,6 +60,13 @@
       ]
     }
   },
+
+  "product-grid#landing": {},
+
+  "moments#landing": {},
+
+  "session-photos#landing": {},
+
   "slider-layout#demo-images": {
     "props": {
       "itemsPerPage": {
@@ -47,7 +82,7 @@
 
   "rich-text#shelf-title": {
     "props": {
-      "text": "## Summer",
+      "text": "##pruebas de cambio de texto ",
       "blockClass": "shelfTitle"
     }
   },

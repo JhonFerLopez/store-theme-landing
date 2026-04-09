@@ -1,0 +1,52 @@
+/* ── Root ── */
+.root {
+  width: 100%;
+  padding: 24px clamp(16px, 5vw, 80px);
+  box-sizing: border-box;
+}
+
+/* ── Título principal ── */
+.sectionTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: underline;
+  margin: 0 0 48px;
+}
+
+/* ── Grid 5 columnas × 2 filas ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+}
+
+/* ── Celda ── */
+.cell {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.cell:hover .image {
+  transform: scale(1.06);
+}
+
+/* ── Mobile: 4 columnas × 4 filas (16 fotos visible, se adapta si son 10) ── */
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "hero-slider": {
+    "component": "HeroSlider"
+  },
+  "product-grid": {
+    "component": "ProductGrid"
+  },
+  "moments": {
+    "component": "Moments"
+  },
+  "session-photos": {
+    "component": "SessionPhotos"
+  }
+}

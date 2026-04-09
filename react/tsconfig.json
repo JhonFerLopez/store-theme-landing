@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "esnext",
+    "lib": ["dom", "es6", "es2017"],
+    "jsx": "react",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": false,
+    "ignoreDeprecations": "6.0",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "typeRoots": ["./node_modules/@types", "./typings"]
+  },
+  "include": ["./**/*.ts", "./**/*.tsx"]
+}
