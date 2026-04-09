@@ -30,9 +30,9 @@ const ItemProduct = ({ product }: { product: Product }) => {
         </div>
       </div>
       <div className={styles.panel_cart}>
-        <button>
-          
-        </button>
+        <a className={styles.cartButton} href={product.buyUrl}>
+          añadir
+        </a>
       </div>
 
     </div>

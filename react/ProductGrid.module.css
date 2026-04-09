@@ -73,28 +73,19 @@
   margin: 5px 0px 10px 0px;
 }
 
-/* ── Dots: variantes de color ── */
-.dots {
+.panel_cart {
   display: flex;
-  gap: 6px;
-  align-items: center;
+  flex-direction: column;
+  background: #F2F2F2;
+  padding: 12px 16px 14px;
+  height: auto;
 }
 
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #aaa;
-  border: 1px solid transparent;
-  cursor: pointer;
-  padding: 0;
-  transition: border-color 0.2s ease, transform 0.2s ease;
-}
-
-.dotActive {
-  border-color: #000;
-  transform: scale(1.25);
-  background: #4C2B08;
+.cartButton {
+  display: inline-block;
+  color: #000;
+  font-size: 12px;
+  text-decoration: none;
 }
 
 /* ── Tallas ── */
